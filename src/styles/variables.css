@@ -1,0 +1,11 @@
+:root {
+  --font-logo: "Frank Ruhl Libre", serif;
+  --font-body: "Arimo", sans-serif;
+
+  --color-primary-bg: #f7f2de;
+  --color-text: #0b0a08;
+  --color-secondary-bg: #ffffff;
+  --color-red: #dc4131;
+  --color-blue: #e1eaf0;
+  --color-green: #068f51;
+}

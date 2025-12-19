@@ -1,0 +1,37 @@
+[
+  {
+    "id": "oats",
+    "name": "Oats",
+    "price": " 48 kr / kg",
+    "weight": "1 kg",
+    "image": "/images/oats.avif"
+  },
+  {
+    "id": "onions",
+    "name": "Red Onions",
+    "price": " 45 kr / kg",
+    "weight": "1 kg",
+    "image": "/images/onions.avif"
+  },
+  {
+    "id": "garlic",
+    "name": "Garlic",
+    "price": " 38 kr / kg",
+    "weight": "0.2 kg",
+    "image": "/images/garlic.avif"
+  },
+  {
+    "id": "potatoes",
+    "name": "Potato",
+    "price": " 32 kr / kg",
+    "weight": "2 kg",
+    "image": "/images/potatoes.avif"
+  },
+  {
+    "id": "carrots",
+    "name": "Carrots",
+    "price": " 48 kr / kg",
+    "weight": "1 kg",
+    "image": "/images/carrots.avif"
+  }
+]
